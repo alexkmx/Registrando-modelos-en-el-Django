@@ -28,4 +28,5 @@ if not settings.TESTING:
     urlpatterns = [
         *urlpatterns,
         path("__debug__/", include("debug_toolbar.urls")),
+        path("analytics/", include("analytics.urls")),
     ]
