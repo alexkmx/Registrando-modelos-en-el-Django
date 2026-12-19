@@ -35,6 +35,13 @@ ALLOWED_HOSTS = list(map(str.strip, allowed_hosts.split(",")))
 # Application definitions
 INSTALLED_APPS = [
     "pages.apps.PagesConfig",
+    "accounts.apps.AccountsConfig",
+    "addresses.apps.AddressesConfig",
+    "analytics.apps.AnalyticsConfig",
+    "billing.apps.BillingConfig",
+    "carts.apps.CartsConfig",
+    "products.apps.ProductsConfig",
+    "order.apps.OrderConfig",
     "django.contrib.admin",
     "django.contrib.auth",
     "django.contrib.contenttypes",
